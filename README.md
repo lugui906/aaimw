@@ -22,7 +22,7 @@ Aaim 的单页介绍站：常驻桌面的 AI 助手，用 MCP + Shell + GUI + AP
 
 | 文件 | 大小 | 下载 |
 |---|---|---|
-| `aaim-1.0.0-x64_20261115_003018.msi` | 185.02 MB | <https://yun.139.com/shareweb/#/w/i/2yA8G1nZmxRxh> |
+| `aaim-1.3.7-x64.msi` | 207.03 MB | <https://yun.139.com/shareweb/#/w/i/2yA8T1ciWK0s2> |
 
 下载后直接双击安装（SmartScreen 提示「未知发布者」时选「更多信息 → 仍要运行」）。
 按当前用户安装，不需要管理员权限。
