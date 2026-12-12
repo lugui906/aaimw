@@ -3,15 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Aaim 全网统一版 —— Windows / Linux / 安卓 下载</title>
-<meta name="description" content="Aaim 是常驻 Windows 桌面的 AI 助手：用 MCP + Shell + GUI + API 四层控制替你操作软件，接掉文档、表格、浏览器、文件与日常流程里的重复活。快、省、轻，数据留在本机，三步装好。">
+<title>Aaim —— 把电脑交给 AI 助手，你去忙你的</title>
+<meta name="description" content="Aaim 常驻桌面，一个输入框接住大部分软件操作：先走命令行、技能、插件与 MCP，接口够不着才自己看屏幕点。交代一句就能走开，它到点自己醒、干完自己收工；缺什么功能它自己写插件、自己改界面。办公文档、教师课件、代码工程、视频剪辑都能接，数据留在本机。">
 <link rel="canonical" href="https://lugui906.github.io/aaimw/">
 <meta name="theme-color" content="#f2f6fc">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Aaim">
 <meta property="og:locale" content="zh_CN">
-<meta property="og:title" content="Aaim 全网统一版 —— Windows / Linux / 安卓 下载">
-<meta property="og:description" content="MCP + Shell + GUI + API 四层控制，替你做掉大部分重复软件操作。快、省、轻，数据留本机。">
+<meta property="og:title" content="Aaim —— 把电脑交给 AI 助手，你去忙你的">
+<meta property="og:description" content="接口优先、界面兜底；交代一句就能走开，它自己跑完。缺什么功能自己写插件、自己改界面。数据留本机。">
 <meta property="og:url" content="https://lugui906.github.io/aaimw/">
 <meta property="og:image" content="https://lugui906.github.io/aaimw/og.png">
 <meta property="og:image:width" content="1200">
@@ -168,6 +168,12 @@ section{padding:64px 0}
 @media(max-width:980px){.layer-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.layers-panel{padding:28px 20px;border-radius:20px}.layer-grid{grid-template-columns:1fr}}
 
+/* 无人值守 / 自己长本事：用浅底把这两段和后面的快省轻分开 */
+#unattended{background:linear-gradient(180deg,#f7fbff,#eef6ff);border-block:1px solid var(--line)}
+#unattended .stat .big{font-size:56px;letter-spacing:-1px}
+#grow{background:#fff}
+#grow .card{background:linear-gradient(170deg,#fff,#f6fbff)}
+
 /* 快省轻 */
 .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .stat{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px;box-shadow:var(--sh-sm);position:relative;overflow:hidden;transition:.25s}
@@ -317,7 +323,8 @@ footer p.copyright{margin-top:8px;opacity:.7}
     <b>Aaim <span>全网统一版</span></b>
     <div class="links">
       <a class="opt" href="#do">能做什么</a>
-      <a class="opt" href="#layers">四层控制</a>
+      <a class="opt" href="#layers">怎么干活</a>
+      <a class="opt" href="#unattended">无人值守</a>
       <a class="opt" href="#fast">快省轻</a>
       <a class="opt" href="#privacy">隐私</a>
       <a class="mini" href="#download"><svg class="i"><use href="#i-download"/></svg>下载</a>
@@ -344,19 +351,19 @@ footer p.copyright{margin-top:8px;opacity:.7}
   <div class="wrap">
     <img class="icon" src="aaim.png" alt="Aaim 图标">
     <div class="badge"><svg class="i"><use href="#i-window"/></svg>全网统一版 · Windows 10 / 11 · 数据留本机</div>
-    <h1>大多数软件操作<br><span class="grad">交给 Aaim</span></h1>
+    <h1>把电脑交给 Aaim<br><span class="grad">你去忙你的</span></h1>
     <p class="lead">
-      Aaim 常驻桌面，能看屏幕、点按钮、跑脚本、调接口。
-      文档、表格、浏览器、文件夹里的重复操作，说一句就替你做完。
+      你只说一句要做什么。它自己挑最稳的那条路：先调命令行、工具和插件，
+      接口够不着了才像人一样看屏幕去点。交代完就能走开，它到点自己醒、干完自己收工。
     </p>
     <div class="cta">
       <a class="btn dl" href="#download"><svg class="i"><use href="#i-download"/></svg>下载 Aaim</a>
       <a class="btn ghost" href="#do">看它能做什么</a>
     </div>
     <div class="meta">
-      <div><b>快</b>一句话直达结果</div>
-      <div><b>省</b>少装几套软件</div>
-      <div><b>轻</b>不折腾环境</div>
+      <div><b>优先</b>先调接口，再点界面</div>
+      <div><b>走开</b>无人值守也能做完</div>
+      <div><b>自长</b>缺什么自己写</div>
       <div><b>本机</b>数据留在电脑</div>
     </div>
     <div class="ver">Windows 10 / 11（64 位）· 单个 MSI 安装包 · 185 MB</div>
@@ -367,22 +374,22 @@ footer p.copyright{margin-top:8px;opacity:.7}
   <div class="wrap">
     <div class="sec-head">
       <div class="k">What It Does</div>
-      <h2>点、找、填、导、整，这些活它都能接</h2>
-      <p>不是只会聊天。Aaim 能直接操作你正在用的软件，把大部分需要手工点击的步骤接过去。</p>
+      <h2>换的是活，不换的是那个输入框</h2>
+      <p>办公文档、教师课件、代码工程、视频剪辑 —— 不管哪种活，都从同一个框开始。你不用记功能藏在哪个菜单里，也不用为每种活再学一套工具。</p>
     </div>
     <div class="grid">
-      <div class="card"><div class="ico"><svg class="i"><use href="#i-table"/></svg></div><h3>Excel 与报表</h3>
-        <p>汇总、清洗、透视、画图，按你的口径直接出结果，不用一格一格复制粘贴。</p></div>
-      <div class="card"><div class="ico"><svg class="i"><use href="#i-file"/></svg></div><h3>Word 与 PPT</h3>
-        <p>批量替换、统一格式、生成初稿，改完直接交付，不怕文件多。</p></div>
-      <div class="card"><div class="ico"><svg class="i"><use href="#i-globe"/></svg></div><h3>浏览器</h3>
-        <p>查资料、比价格、填表单，把网页上的数据整理成表，省掉来回切换。</p></div>
+      <div class="card"><div class="ico"><svg class="i"><use href="#i-table"/></svg></div><h3>办公文档与报表</h3>
+        <p>表格汇总、清洗去重、透视画图；Word 批量替换、统一格式、生成初稿。</p></div>
+      <div class="card"><div class="ico"><svg class="i"><use href="#i-file"/></svg></div><h3>教师课件与讲义</h3>
+        <p>PPT 排版统一、批量配图、讲义整理，把散乱的素材拼成能直接上课的一份。</p></div>
+      <div class="card"><div class="ico"><svg class="i"><use href="#i-code"/></svg></div><h3>代码与工程</h3>
+        <p>改配置、跑测试、读报错、修构建；批量的活一条命令做完，比一层层点菜单更稳。</p></div>
       <div class="card"><div class="ico"><svg class="i"><use href="#i-folder"/></svg></div><h3>文件与文件夹</h3>
         <p>批量重命名、按规则归档、查找、转换格式，几分钟的活交给它。</p></div>
-      <div class="card"><div class="ico"><svg class="i"><use href="#i-monitor"/></svg></div><h3>日常软件</h3>
-        <p>打开应用、点按钮、填表单、导出数据，像人一样操作，不需要软件提供接口。</p></div>
+      <div class="card"><div class="ico"><svg class="i"><use href="#i-zap"/></svg></div><h3>视频剪辑</h3>
+        <p>挑素材、去静音、上字幕、改画幅、导出成片；本地渲染，素材不出机器。</p></div>
       <div class="card"><div class="ico"><svg class="i"><use href="#i-clock"/></svg></div><h3>定时与重复</h3>
-        <p>每天汇总、每周导出、每月归档，到点自动跑，不用自己盯着。</p></div>
+        <p>每天汇总、每周导出、每月归档，到点自己跑，不用自己盯着。</p></div>
     </div>
   </div>
 </section>
@@ -391,33 +398,33 @@ footer p.copyright{margin-top:8px;opacity:.7}
   <div class="wrap">
     <div class="layers-panel">
       <div class="sec-head">
-        <div class="k">Control</div>
-        <h2>四层控制，总有一层能落到实处</h2>
-        <p>MCP + Shell + GUI + API 协同：同一件事的四条路径，能调就调，能点就点。</p>
+        <div class="k">How It Works</div>
+        <h2>先走最稳的路，走不通再动手</h2>
+        <p>能调接口就不点界面：命令行和工具优先，看屏幕点按钮只做兜底。一层走不通，它自动换下一层 —— 你不用回来救它。</p>
       </div>
       <div class="layer-grid">
         <div class="layer">
-          <div class="ltag">01 · MCP</div>
-          <h3>接入工具</h3>
-          <p>把标准工具和外部服务接进来，需要什么能力就扩展什么。</p>
+          <div class="ltag">01 · SHELL</div>
+          <h3>命令行与脚本</h3>
+          <p>主力层。批量、精确、可复现，九成以上的活在这一层就干完了。</p>
         </div>
         <div class="layer">
-          <div class="ltag">02 · SHELL</div>
-          <h3>命令与脚本</h3>
-          <p>直接执行命令和脚本，批量处理、格式转换一步到位。</p>
+          <div class="ltag">02 · 技能 / 插件 / MCP</div>
+          <h3>把能力接进来</h3>
+          <p>常用的能力一次装好；没有的，它自己写一个插件接上。</p>
         </div>
         <div class="layer">
-          <div class="ltag">03 · GUI</div>
-          <h3>像人一样点</h3>
-          <p>看屏幕、点按钮、填表单，能用鼠标的软件都能操作。</p>
-        </div>
-        <div class="layer">
-          <div class="ltag">04 · API</div>
+          <div class="ltag">03 · API</div>
           <h3>系统与接口</h3>
-          <p>调用接口、读写数据，把几个系统串成一条流程。</p>
+          <p>能调就调，把你的几个系统串成一条流程；要另外收费的接口，就绕开。</p>
+        </div>
+        <div class="layer">
+          <div class="ltag">04 · GUI</div>
+          <h3>看屏幕去点</h3>
+          <p>兜底层。实在没有接口，才截图、认字、点按钮 —— 慢一点，但能把事做完。</p>
         </div>
       </div>
-      <div class="layer-foot">该用哪层，由 Aaim 自己判断。<b>一层走不通，就换一层。</b></div>
+      <div class="layer-foot">顺序由它自己判断：<b>能调接口绝不点界面。</b>接口够不着了，才换成眼睛和手。</div>
     </div>
   </div>
 </section>
@@ -437,12 +444,45 @@ footer p.copyright{margin-top:8px;opacity:.7}
   </div>
 </section>
 
+<section id="unattended">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="k">Unattended</div>
+      <h2>交代完，你就可以走了</h2>
+      <p>不用守着屏幕，也不用半夜起来点一下。到点它自己醒，干完自己收工，结果放在你要的位置。</p>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="big">01</div><h3>只说一次</h3><p>一句需求就是全部输入。不用拆步骤、不用写脚本、不用告诉它先点哪里。</p></div>
+      <div class="stat"><div class="big">02</div><h3>到点自己醒</h3><p>定好时间它自己开始，人在不在旁边都一样。你在开会、在通勤、在睡觉，它照跑。</p></div>
+      <div class="stat"><div class="big">03</div><h3>干完自己收工</h3><p>做完直接保存到该在的地方，再告诉你结果。中途卡住会换一条路，不会死在那儿等。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="grow">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="k">Grows With You</div>
+      <h2>缺什么，它自己补上</h2>
+      <p>要的功能没有，它自己写一个插件接上；按钮不顺手，它自己把界面挪一挪。用得越久，越像给你一个人做的。</p>
+    </div>
+    <div class="grid">
+      <div class="card"><div class="ico"><svg class="i"><use href="#i-plug"/></svg></div><h3>自己写插件</h3>
+        <p>缺一个能力，它当场写一个插件装上去，下次直接用，不用等版本更新。</p></div>
+      <div class="card"><div class="ico"><svg class="i"><use href="#i-window"/></svg></div><h3>自己调设置和界面</h3>
+        <p>常用按钮挪到顺手的位置，默认项改成你的习惯；连界面都能改，不只是改配置。</p></div>
+      <div class="card"><div class="ico"><svg class="i"><use href="#i-chat"/></svg></div><h3>记住你这一套</h3>
+        <p>你的口径、你的目录、你的排版偏好 —— 记在本机，下次不用重新交代一遍。</p></div>
+    </div>
+  </div>
+</section>
+
 <section id="fast">
   <div class="wrap">
     <div class="sec-head">
       <div class="k">Fast · Save · Light</div>
       <h2>快、省、轻，才是日常工具该有的样子</h2>
-      <p>不是多一个要伺候的软件，而是少干一堆重复活。</p>
+      <p>不是多一个要伺候的软件，而是少干一堆重复活，少装几套只为干一件事的工具。</p>
     </div>
     <div class="stats">
       <div class="stat"><div class="big">快</div><h3>一句话，直接到结果</h3><p>不用在菜单里点十几层，也不用反复复制粘贴。</p></div>
@@ -546,7 +586,7 @@ footer p.copyright{margin-top:8px;opacity:.7}
 <section class="closing-sec">
   <div class="wrap">
     <div class="closing">
-      <h2>把重复操作交出去，<br>把时间留给正事</h2>
+      <h2>把电脑交给 Aaim，<br>你去忙你的</h2>
       <p>Windows 10 / 11 · 三步装好 · 数据留本机</p>
       <a class="btn dl" href="#download"><svg class="i"><use href="#i-download"/></svg>下载 Aaim</a>
     </div>
@@ -562,7 +602,7 @@ footer p.copyright{margin-top:8px;opacity:.7}
       <a class="pill" href="https://lugui906.github.io/aaima/" target="_blank" rel="noopener"><svg class="i"><use href="#i-phone"/></svg>安卓版</a>
       <a class="pill" href="#top"><svg class="i"><use href="#i-up"/></svg>回到顶部</a>
     </div>
-    <p>Aaim · Windows 版 —— 把大部分软件操作交给 AI</p>
+    <p>Aaim · Windows 版 —— 一个输入框接住大部分软件操作，数据留本机</p>
     <p class="copyright">© <span id="y">2026</span> Aaim</p>
   </div>
 </footer>
