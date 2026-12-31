@@ -703,28 +703,44 @@ footer p.copyright{margin-top:8px;opacity:.7}
 </footer>
 
 <script>
-document.getElementById('y').textContent = new Date().getFullYear();
+document.getElementById('y').textContent = '2027';
 
 const nav = document.getElementById('topnav');
 addEventListener('scroll', () => nav.classList.toggle('scrolled', scrollY > 8), {passive: true});
 
+function legacyCopy(text) {
+  const ta = document.createElement('textarea');
+  ta.value = text;
+  ta.setAttribute('readonly', '');
+  ta.style.position = 'fixed';
+  ta.style.top = '0';
+  ta.style.left = '-9999px';
+  ta.style.opacity = '0';
+  document.body.appendChild(ta);
+  ta.focus();
+  ta.select();
+  ta.setSelectionRange(0, text.length);
+  let ok = false;
+  try { ok = document.execCommand('copy'); } catch { ok = false; }
+  ta.remove();
+  return ok;
+}
+function copyText(text) {
+  if (legacyCopy(text)) return Promise.resolve(true);
+  if (navigator.clipboard && window.isSecureContext) {
+    return navigator.clipboard.writeText(text).then(() => true, () => false);
+  }
+  return Promise.resolve(false);
+}
 document.querySelectorAll('.copy').forEach(btn => {
-  btn.addEventListener('click', async () => {
-    const text = btn.dataset.copy;
-    const label = btn.dataset.label || '复制';
-    try {
-      await navigator.clipboard.writeText(text);
-      btn.textContent = '已复制';
-    } catch {
-      const ta = document.createElement('textarea');
-      ta.value = text;
-      document.body.appendChild(ta);
-      ta.select();
-      document.execCommand('copy');
-      ta.remove();
-      btn.textContent = '已复制';
-    }
-    setTimeout(() => { btn.textContent = label; }, 1600);
+  btn.addEventListener('click', () => {
+    const text = btn.dataset.copy || '';
+    const label = btn.dataset.label || btn.textContent;
+    copyText(text).then(ok => {
+      btn.textContent = ok ? '已复制' : '复制失败';
+      btn.classList.toggle('done', ok);
+      setTimeout(() => { btn.textContent = label; btn.classList.remove('done'); }, 1600);
+    });
   });
 });
 </script>
